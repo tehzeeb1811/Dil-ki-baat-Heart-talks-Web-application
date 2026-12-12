@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dil Ki Baat · Women's Mental Health Space</title>
+  <meta name="description"
+    content="Dil Ki Baat is a gentle, open-source space for women's mental health: learn, share stories, make friends, practise, and book real psychologists." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="C:\Users\tehze\Desktop\Dil ki baat\style.css" />
+</head>
+
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="nav">
+    <a href="#home" class="logo">💗 Dil Ki Baat</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    <nav id="navLinks">
+      <a href="#home" data-link="home">Home</a>
+      <a href="#education" data-link="education">Education</a>
+      <a href="#stories" data-link="stories">Stories</a>
+      <a href="#friendship" data-link="friendship">Friendship</a>
+      <a href="#exercises" data-link="exercises">Exercises</a>
+      <a href="#psychologists" data-link="psychologists" class="pill">Get Help</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============ HOME ============ -->
+    <section class="page" id="home">
+      <div class="hero">
+        <div class="hero-text">
+          <span class="tag">A safe space for women 🌸</span>
+          <h1>Your heart has a voice.<br /><em>Let's talk about it.</em></h1>
+          <p>Dil Ki Baat means "matters of the heart". Learn, share, connect and heal, at your own pace, with women who
+            understand.</p>
+          <div class="hero-btns">
+            <a href="#education" class="btn">Start Learning</a>
+            <a href="#psychologists" class="btn btn-outline">Talk to a Psychologist</a>
+          </div>
+        </div>
+        <div class="hero-img">
+          <img src="https://picsum.photos/seed/dilkibaat-hero/700/800" alt="Peaceful woman at sunrise"
+            onerror="this.style.display='none'" />
+        </div>
+      </div>
+
+      <div class="container">
+        <h2 class="section-title">Five gentle ways we support you</h2>
+        <div class="grid cards-5">
+          <a href="#education" class="module-card">
+            <img src="https://picsum.photos/seed/dkb-education/500/340" alt="Education" />
+            <div>
+              <h3>📚 Education</h3>
+              <p>Videos, books and guides on why mental health matters.</p>
+            </div>
+          </a>
+          <a href="#stories" class="module-card">
+            <img src="https://picsum.photos/seed/dkb-stories/500/340" alt="Stories" />
+            <div>
+              <h3>🕊️ Stories</h3>
+              <p>Real voices. You are not alone.</p>
+            </div>
+          </a>
+          <a href="#friendship" class="module-card">
+            <img src="https://picsum.photos/seed/dkb-friends/500/340" alt="Friendship" />
+            <div>
+              <h3>🤝 Friendship</h3>
+              <p>Find sisters who truly get it. Chat safely.</p>
+            </div>
+          </a>
+          <a href="#exercises" class="module-card">
+            <img src="https://picsum.photos/seed/dkb-exercise/500/340" alt="Exercises" />
+            <div>
+              <h3>🌿 Exercises</h3>
+              <p>Walking, writing, breathing and small joyful games.</p>
+            </div>
+          </a>
+          <a href="#psychologists" class="module-card">
+            <img src="https://picsum.photos/seed/dkb-psych/500/340" alt="Psychologists" />
+            <div>
+              <h3>💬 Psychologists</h3>
+              <p>Book online sessions with licensed professionals.</p>
+            </div>
+          </a>
+        </div>
+
+        <div class="stats">
+          <div><strong>1 in 3</strong><span>women face anxiety or depression at some point</span></div>
+          <div><strong>100%</strong><span>judgement-free, always</span></div>
+          <div><strong>Free</strong><span>and open source</span></div>
+        </div>
+
+        <div class="quote-box">
+          <p id="dailyQuote">"You don't have to be strong all the time."</p>
+          <button class="btn btn-small" id="newQuote">New gentle reminder ✨</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="page" id="education">
+      <div class="page-head">
+        <h1>📚 Education</h1>
+        <p>Understanding your mind is the first act of self-care.</p>
+      </div>
+      <div class="container">
+
+        <div class="tabs" id="eduTabs">
+          <button class="tab active" data-tab="what">What is mental health?</button>
+          <button class="tab" data-tab="why">Why it matters</button>
+          <button class="tab" data-tab="disorders">Common conditions</button>
+          <button class="tab" data-tab="coping">When you're exhausted</button>
+        </div>
+
+        <div class="tab-panel active" id="tab-what">
+          <div class="two-col">
+            <img src="https://picsum.photos/seed/dkb-what/600/420" alt="Mental wellbeing" />
+            <div>
+              <h2>What is mental health?</h2>
+              <p>Mental health is how we think, feel and act. It shapes how we handle stress, relate to others and make
+                choices. It is not just the absence of illness. It is feeling emotionally balanced enough to live, work,
+                love and rest.</p>
+              <p>For women, hormonal changes, caregiving load, social expectations, and often silence around emotions
+                can add extra weight. Naming this weight is not weakness. It is wisdom.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="tab-why">
+          <div class="two-col">
+            <img src="https://picsum.photos/seed/dkb-why/600/420" alt="Why it matters" />
+            <div>
+              <h2>Why it matters</h2>
+              <ul class="checks">
+                <li>It affects sleep, appetite, energy and physical health.</li>
+                <li>It shapes relationships, parenting, studies and careers.</li>
+                <li>Early support prevents small struggles from becoming big ones.</li>
+                <li>Caring for yourself helps you care for the people you love.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="tab-disorders">
+          <h2>Common conditions</h2>
+          <p class="muted">This is general information, not a diagnosis. Only a qualified professional can diagnose.</p>
+          <div class="accordion">
+            <details>
+              <summary>Anxiety</summary>
+              <p>Persistent worry, restlessness, racing heart or trouble sleeping. Very common and very treatable with
+                therapy, skills and sometimes medication.</p>
+            </details>
+            <details>
+              <summary>Depression</summary>
+              <p>Ongoing low mood, loss of interest, tiredness, changes in sleep or appetite, feelings of worthlessness.
+                It is an illness, not a character flaw.</p>
+            </details>
+            <details>
+              <summary>Postpartum depression</summary>
+              <p>Sadness, anxiety or detachment after childbirth that lasts beyond the first couple of weeks. Support
+                from doctors and family really helps.</p>
+            </details>
+            <details>
+              <summary>PTSD & trauma</summary>
+              <p>Flashbacks, nightmares or feeling on edge after frightening or painful experiences. Trauma-informed
+                therapy can help you heal.</p>
+            </details>
+            <details>
+              <summary>Eating disorders</summary>
+              <p>Unhealthy relationships with food and body image. Early professional help leads to better recovery.</p>
+            </details>
+            <details>
+              <summary>Burnout</summary>
+              <p>Deep exhaustion from long-term stress, often from work or caregiving, with cynicism and reduced ability
+                to cope.</p>
+            </details>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="tab-coping">
+          <h2>When you feel mentally exhausted</h2>
+          <div class="grid cards-3">
+            <div class="soft-card">
+              <h3>1. Pause</h3>
+              <p>Stop. Put a hand on your chest. Take three slow breaths.</p>
+            </div>
+            <div class="soft-card">
+              <h3>2. Name it</h3>
+              <p>Say "I feel overwhelmed" out loud or write it. Naming softens it.</p>
+            </div>
+            <div class="soft-card">
+              <h3>3. Shrink the day</h3>
+              <p>Pick just one small task. Drink water. Eat something. Rest.</p>
+            </div>
+            <div class="soft-card">
+              <h3>4. Reach out</h3>
+              <p>Message one trusted person. You do not need perfect words.</p>
+            </div>
+            <div class="soft-card">
+              <h3>5. Move gently</h3>
+              <p>A 10 minute walk or stretching shifts your mood.</p>
+            </div>
+            <div class="soft-card">
+              <h3>6. Get help</h3>
+              <p>If it lasts weeks or feels unbearable, book a psychologist.</p>
+            </div>
+          </div>
+        </div>
+
+        <h2 class="section-title">🎥 Videos to watch</h2>
+        <p class="muted center">Click a card to search YouTube for the topic. (You can replace these with direct video
+          embeds later.)</p>
+        <div class="grid cards-3">
+          <a class="media-card" target="_blank" rel="noopener"
+            href="https://www.youtube.com/results?search_query=what+is+mental+health+explained">
+            <img src="https://picsum.photos/seed/dkb-v1/500/300" alt="" />
+            <div>
+              <h3>What is mental health?</h3>
+              <p>A simple introduction</p>
+            </div><span class="play">▶</span>
+          </a>
+          <a class="media-card" target="_blank" rel="noopener"
+            href="https://www.youtube.com/results?search_query=how+to+cope+with+anxiety+TED">
+            <img src="https://picsum.photos/seed/dkb-v2/500/300" alt="" />
+            <div>
+              <h3>Coping with anxiety</h3>
+              <p>Talks and techniques</p>
+            </div><span class="play">▶</span>
+          </a>
+          <a class="media-card" target="_blank" rel="noopener"
+            href="https://www.youtube.com/results?search_query=women+mental+health+burnout">
+            <img src="https://picsum.photos/seed/dkb-v3/500/300" alt="" />
+            <div>
+              <h3>Women & burnout</h3>
+              <p>Why we feel so tired</p>
+            </div><span class="play">▶</span>
+          </a>
+        </div>
+
+        <h2 class="section-title">📖 Books to read</h2>
+        <div class="grid cards-4">
+          <a class="book" target="_blank" rel="noopener"
+            href="https://www.goodreads.com/search?q=Maybe+You+Should+Talk+to+Someone"><span>📕</span>
+            <h3>Maybe You Should Talk to Someone</h3>
+            <p>Lori Gottlieb</p>
+          </a>
+          <a class="book" target="_blank" rel="noopener"
+            href="https://www.goodreads.com/search?q=The+Body+Keeps+the+Score"><span>📗</span>
+            <h3>The Body Keeps the Score</h3>
+            <p>Bessel van der Kolk</p>
+          </a>
+          <a class="book" target="_blank" rel="noopener"
+            href="https://www.goodreads.com/search?q=Daring+Greatly+Brene+Brown"><span>📘</span>
+            <h3>Daring Greatly</h3>
+            <p>Brené Brown</p>
+          </a>
+          <a class="book" target="_blank" rel="noopener"
+            href="https://www.goodreads.com/search?q=Burnout+The+Secret+to+Unlocking+the+Stress+Cycle"><span>📙</span>
+            <h3>Burnout</h3>
+            <p>Emily & Amelia Nagoski</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STORIES ============ -->
+    <section class="page" id="stories">
+      <div class="page-head">
+        <h1>🕊️ Stories</h1>
+        <p>Read, listen, and remember: you are not alone.</p>
+      </div>
+      <div class="container">
+        <div class="filters" id="storyFilters">
+          <button class="chip active" data-f="all">All</button>
+          <button class="chip" data-f="anxiety">Anxiety</button>
+          <button class="chip" data-f="grief">Grief</button>
+          <button class="chip" data-f="motherhood">Motherhood</button>
+          <button class="chip" data-f="career">Career</button>
+        </div>
+        <div class="grid cards-3" id="storyGrid"></div>
+
+        <div class="share-box">
+          <h2>Share your own story 💌</h2>
+          <p class="muted">Anonymous is okay. Your words might be someone else's lifeline.</p>
+          <form id="storyForm">
+            <input type="text" id="sName" placeholder="Your name (or 'Anonymous')" required />
+            <select id="sTopic">
+              <option value="anxiety">Anxiety</option>
+              <option value="grief">Grief</option>
+              <option value="motherhood">Motherhood</option>
+              <option value="career">Career</option>
+            </select>
+            <textarea id="sText" rows="5" placeholder="Write your story here…" required></textarea>
+            <button class="btn" type="submit">Share my story</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Story modal -->
+    <div class="modal" id="storyModal">
+      <div class="modal-box">
+        <button class="close" data-close>&times;</button>
+        <h2 id="mTitle"></h2>
+        <p class="muted" id="mMeta"></p>
+        <p id="mBody"></p>
+        <button class="btn btn-small" id="listenBtn">🔊 Listen to this story</button>
+      </div>
+    </div>
+
+    <!-- ============ FRIENDSHIP ============ -->
+    <section class="page" id="friendship">
+      <div class="page-head">
+        <h1>🤝 Friendship</h1>
+        <p>Healing is easier when someone says "me too".</p>
+      </div>
+      <div class="container">
+        <div class="chat-layout">
+          <aside class="friends">
+            <h3>Sisters online</h3>
+            <div id="friendList"></div>
+            <p class="muted small">Be kind. Never share phone numbers, addresses or passwords.</p>
+          </aside>
+          <div class="chat">
+            <div class="chat-head" id="chatHead">Select a friend to start chatting 💬</div>
+            <div class="chat-body" id="chatBody"></div>
+            <form class="chat-form" id="chatForm">
+              <input type="text" id="chatInput" placeholder="Type a kind message…" autocomplete="off" disabled />
+              <button class="btn btn-small" disabled id="chatSend">Send</button>
+            </form>
+          </div>
+        </div>
+        <p class="muted center small">Demo chat: replies are simulated. Connect a backend (Firebase, Socket.io) to make
+          it real.</p>
+      </div>
+    </section>
+
+    <!-- ============ EXERCISES ============ -->
+    <section class="page" id="exercises">
+      <div class="page-head">
+        <h1>🌿 Exercises</h1>
+        <p>Tiny daily habits quietly rewire how you feel.</p>
+      </div>
+      <div class="container">
+        <div class="why-box">
+          <strong>Why exercises?</strong> Repeating positive thoughts, moving your body and slowing your breath calm the
+          nervous system and build healthier thinking patterns over time. They support therapy but do not replace it.
+        </div>
+
+        <div class="grid cards-2">
+
+          <!-- Affirmation -->
+          <div class="ex-card">
+            <h3>✍️ Affirmation writing</h3>
+            <p class="muted">Write your affirmation again and again. Goal: 10, 15 or even 100 a day.</p>
+            <input type="text" id="affText" value="I am enough" />
+            <div class="row">
+              <label>Goal: <select id="affGoal">
+                  <option>10</option>
+                  <option selected>15</option>
+                  <option>50</option>
+                  <option>100</option>
+                </select></label>
+              <span id="affCount" class="count">0 / 15</span>
+            </div>
+            <div class="progress">
+              <div id="affBar"></div>
+            </div>
+            <div class="row">
+              <button class="btn btn-small" id="affAdd">I wrote it ✓</button>
+              <button class="btn btn-small btn-outline" id="affReset">Reset</button>
+            </div>
+            <div class="aff-list" id="affList"></div>
+          </div>
+
+          <!-- Walking -->
+          <div class="ex-card">
+            <h3>🚶‍♀️ 7-day walking challenge</h3>
+            <p class="muted">Walk 15 to 20 minutes daily. Tick each day you complete.</p>
+            <div class="days" id="walkDays"></div>
+            <div class="progress">
+              <div id="walkBar"></div>
+            </div>
+            <p id="walkMsg" class="small center"></p>
+          </div>
+
+          <!-- Breathing -->
+          <div class="ex-card">
+            <h3>🌬️ Calm breathing</h3>
+            <p class="muted">Breathe in as the circle grows, out as it shrinks.</p>
+            <div class="breath-wrap">
+              <div class="breath" id="breath">Ready</div>
+            </div>
+            <div class="row center"><button class="btn btn-small" id="breathBtn">Start</button></div>
+          </div>
+
+          <!-- Gratitude -->
+          <div class="ex-card">
+            <h3>🌸 Gratitude journal</h3>
+            <p class="muted">Write 3 small things you're thankful for today.</p>
+            <input type="text" class="grat" placeholder="1." />
+            <input type="text" class="grat" placeholder="2." />
+            <input type="text" class="grat" placeholder="3." />
+            <button class="btn btn-small" id="gratSave">Save for today</button>
+            <p id="gratMsg" class="small"></p>
+          </div>
+
+          <!-- Bubble game -->
+          <div class="ex-card wide">
+            <h3>🫧 Pop the worries</h3>
+            <p class="muted">A refreshing game. Pop the bubbles and let worries float away. Score: <strong
+                id="bubScore">0</strong></p>
+            <div class="bubble-area" id="bubArea"></div>
+            <button class="btn btn-small" id="bubBtn">Start / Restart</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PSYCHOLOGISTS ============ -->
+    <section class="page" id="psychologists">
+      <div class="page-head">
+        <h1>💬 Help from Psychologists</h1>
+        <p>Book a private online session with a licensed professional.</p>
+      </div>
+      <div class="container">
+        <div class="filters" id="psyFilters">
+          <button class="chip active" data-f="all">All</button>
+          <button class="chip" data-f="Anxiety">Anxiety</button>
+          <button class="chip" data-f="Depression">Depression</button>
+          <button class="chip" data-f="Trauma">Trauma</button>
+          <button class="chip" data-f="Relationships">Relationships</button>
+        </div>
+        <div class="grid cards-3" id="psyGrid"></div>
+
+        <div class="share-box">
+          <h2>Are you a psychologist? 🩺</h2>
+          <p class="muted">Create your profile and help women who need you. (Demo: saved in your browser. Real
+            verification needed in production.)</p>
+          <form id="psyForm">
+            <input type="text" id="pName" placeholder="Full name (e.g. Dr. Ayesha Khan)" required />
+            <input type="text" id="pSpec" placeholder="Speciality (Anxiety, Depression, Trauma, Relationships)"
+              required />
+            <input type="text" id="pLic" placeholder="Licence / registration number" required />
+            <input type="number" id="pFee" placeholder="Fee per session (PKR)" required />
+            <textarea id="pBio" rows="3" placeholder="Short bio" required></textarea>
+            <button class="btn" type="submit">Create profile</button>
+          </form>
+        </div>
+
+        <div class="emergency">
+          <strong>⚠️ In an emergency</strong>: if you're in immediate danger or thinking of harming yourself, contact
+          your local emergency services or go to the nearest hospital right now. Dil Ki Baat is not an emergency
+          service.
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking modal -->
+    <div class="modal" id="bookModal">
+      <div class="modal-box">
+        <button class="close" data-close>&times;</button>
+        <h2 id="bTitle">Book a session</h2>
+        <form id="bookForm">
+          <input type="text" id="bName" placeholder="Your name" required />
+          <input type="email" id="bEmail" placeholder="Your email" required />
+          <input type="date" id="bDate" required />
+          <select id="bTime">
+            <option>10:00 AM</option>
+            <option>12:00 PM</option>
+            <option>3:00 PM</option>
+            <option>6:00 PM</option>
+            <option>8:00 PM</option>
+          </select>
+          <button class="btn" type="submit">Confirm booking</button>
+        </form>
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    <p>💗 Made with love for every woman who needed to be heard.</p>
+    <p class="small">Dil Ki Baat is educational and supportive. It does not replace professional medical advice. · Open
+      source · MIT License</p>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="C:\Users\tehze\Desktop\Dil ki baat\script.js"></script>
+</body>
+
+</html>
